@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- To use another implementation of IDao, change only the class here -->
+    <bean id="dao" class="isga.com.dao.DaoImpl">
+        <property name="url"
+                  value="jdbc:mysql://localhost:3<306/DB_DWM_JEE?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone>=UTC"/>
+        <property name="user" value="root"/>
+        <property name="password" value=""/>
+    </bean>
+</beans>
